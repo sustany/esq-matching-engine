@@ -4,6 +4,9 @@ Search, compare and contact licensed U.S. lawyers from Claude.
 
 ESQ Matching Engine is a listing service, not a lawyer referral service. No lawyer pays for placement or ranking of any kind, and the person chooses whom to contact. License and office details come from official state licensing records. Practice areas are what lawyers listed themselves. Fees and availability appear only where a lawyer has shared them; everything else is labeled unknown. ESQ Matching Engine does not give legal advice, and a listing or a message does not create an attorney-client relationship.
 
+## Lawyer data, basis and removal
+Where lawyer data comes from: license status, admission and office details come from official state licensing records and other official public resources. Practice areas, languages and fees come from the lawyer's own profile or public website, where available. Basis: these are public professional licensing records, published by state licensing authorities so the public can check a lawyer's license; ESQ CoPilot lists only lawyers' business details in their professional role. Removal: a listed lawyer can ask to be removed, or to correct a detail, through https://esqcopilot.com/contact.html or at notices@esqcopilot.com.
+
 ## What it does
 - **get_help_first_answer**: for a short request like "I need a lawyer": up to five listed lawyers (when the matter and state are known), local legal aid and court self-help with sources and dates, fees a lawyer published, and the official license-check site, in one answer. Stores and sends nothing
 - **get_search_filters**: the few filters still needed before a search
@@ -13,11 +16,15 @@ ESQ Matching Engine is a listing service, not a lawyer referral service. No lawy
 - **estimate_legal_cost**: fee information only where it has a real source; otherwise it says so
 - **check_attorney_availability**: availability a lawyer has reported; no calendar is connected
 - **preview_client_message**, **send_client_message**, **get_contact_request_status**, **cancel_contact_request**: the person's own message to one lawyer they picked, only after they approve its exact text. If the person names the other side, that name goes only to that lawyer so the firm can check for conflicts (optional; the firm's phone and website are always shown too)
-- **prepare_case_brief**: puts the person's own notes in order before they call a lawyer: their words kept unchanged, a dated timeline, papers to bring and questions to ask, each item labeled as the person's statement or a suggestion. Deadlines are shown exactly as the person reported them and are not checked. Stores nothing and sends nothing
+- **prepare_case_brief**: puts the person's own notes in order before they call a lawyer: a short summary of the matter, a dated timeline, papers to bring and questions to ask, each item labeled as the person's statement or a suggestion. Deadlines are shown exactly as the person reported them and are not checked. Stores nothing and sends nothing
 - **get_matter_tracker**: where each message the person sent stands (up to 10), with a dated timeline and the real status from its record. Failed and cancelled messages are shown too. A consultation counts only when confirmed
 - **find_company_counsel**: which law firms signed legal opinions in the SEC filings of the 100 largest U.S. public companies over the last 24 months, with links to each filing. SEC legal opinions only; lawsuits and other legal work are not included
 - **update_listing_criteria**, **submit_listing_feedback**, **report_listing_error** (report a wrong or outdated detail; it never changes the order)
 - Older tool names (find_attorneys, request_attorney_introduction and others) keep working until 2026-12-15.
+## What's new in 4.2.1
+- The README states where lawyer data comes from, the basis for listing it, and how a listed lawyer asks to be removed.
+- Organizing notes now starts from a short summary of the matter.
+
 ## What's new in 4.2.0
 - "I need a lawyer" now gets one first answer with listed lawyers, local legal aid and court self-help, and the official license-check site (`get_help_first_answer`).
 - Conflict check: if the person names the other side, the name goes only to the lawyer they picked, so the firm can check for conflicts.
