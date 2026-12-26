@@ -1,20 +1,19 @@
 {
   "name": "esq-copilot",
   "owner": {
-    "name": "Decentralized Publishing LLC",
-    "email": "notices@esqcopilot.com"
+    "name": "Decentralized Publishing LLC"
   },
   "metadata": {
-    "description": "ESQ CoPilot plugins for Claude: search, compare and contact licensed U.S. lawyers."
+    "description": "ESQ² plugins for Claude: find, compare and write to licensed U.S. lawyers."
   },
   "plugins": [
     {
       "name": "esq-matching-engine",
       "source": "./",
-      "description": "Search, filter, compare and contact licensed U.S. lawyers from official licensing records, with local legal aid and a conflict check by the lawyer you pick. Organize your notes before you call and check where your messages stand. A listing service, not a lawyer referral service; the person chooses whom to contact. Not legal advice.",
-      "version": "4.2.1",
+      "description": "Find a U.S. lawyer by issue and city, then write to the lawyer you choose on a private page outside the chat. A listing service, not a lawyer referral service; you choose whom to contact. Not legal advice.",
+      "version": "4.3.0",
       "category": "productivity",
-      "homepage": "https://esqcopilot.com"
+      "homepage": "https://esq2.ai"
     }
   ]
 }
