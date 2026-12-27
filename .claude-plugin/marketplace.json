@@ -11,7 +11,7 @@
       "name": "esq-matching-engine",
       "source": "./",
       "description": "Find a U.S. lawyer by issue and city, then write to the lawyer you choose on a private page outside the chat. A listing service, not a lawyer referral service; you choose whom to contact. Not legal advice.",
-      "version": "4.3.0",
+      "version": "4.3.1",
       "category": "productivity",
       "homepage": "https://esq2.ai"
     }
