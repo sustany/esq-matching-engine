@@ -6,14 +6,6 @@ A chat with an AI is not a private conversation with a lawyer. Find a U.S. lawye
 
 [Try a fictional comparison](REVIEW-EXAMPLE.md) · [Check the ordering example](https://github.com/sustany/esq-verification)
 
-## What happens if the chosen lawyer becomes unavailable?
-
-`python3 review/example.py`
-
-B’s fee stays unknown. The selection pauses when B becomes unavailable. Changing the recipient or message requires a new review.
-
-[Reproduce the checks](review/RESULTS.md) · [GitHub runs](https://github.com/sustany/esq-matching-engine/actions)
-
 ## A first search
 
 > I need help with a rental issue in Fresno, California. Show the sources and dates. Compare published consultation fees and flag anything unknown. Do not contact anyone.
